@@ -1,2 +1,5 @@
-# codeaibc-asif-commander-global-study-abroad
-commander-global-study-abroad by Asif
+# commander-global-study-abroad
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/commander-global-study-abroad/
